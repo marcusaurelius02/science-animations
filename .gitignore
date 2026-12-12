@@ -1,0 +1,4 @@
+media/
+.render/
+__pycache__/
+*.pyc
